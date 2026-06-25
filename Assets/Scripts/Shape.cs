@@ -16,7 +16,7 @@ public class Shape : MonoBehaviour
     {
         //Rotation of the rigidbody
         //at a random range
-        rb.rotaion = Random.Range(0, 360);
+        rb.rotation = Random.Range(0, 360);
         //local scale for the Hexagon
         //equals one for all axes (x,y,z) time ten
         //meaning - localScale = (1,1,1) * 10
@@ -31,10 +31,11 @@ public class Shape : MonoBehaviour
         transform.localScale -= Vector3.one * shrinkSpeed * Time.deltaTime;
 
         //When the object gets to small
-        if (transform.localScale.X < 0.05f)
+        if (transform.localScale.x < 0.05f)
         {
             //Destroy Object
             Destroy(gameObject);
+            Score.score++;
         }
     }
 }

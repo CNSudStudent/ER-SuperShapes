@@ -212,3 +212,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12e8373552587ed4bab05c035de8de2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  rb: {fileID: 8791992982187876463}
+  shrinkSpeed: 3

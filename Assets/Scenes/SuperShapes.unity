@@ -714,6 +714,10 @@ MonoBehaviour:
   - {fileID: 3600819354773241567, guid: b9974bbe1181ab348968ea07c769aa47, type: 3}
   - {fileID: 3417114003247287460, guid: e9a3ccafa5cb3c243b896ab583de24d7, type: 3}
   - {fileID: 5608908145742263239, guid: a7a20bb749b744044bb235ea1e406d4b, type: 3}
+  - {fileID: 2876814049339442106, guid: 44b067a1e686fde4f8e61a2731e48f30, type: 3}
+  - {fileID: 3600819354773241567, guid: a6f4b7a33f28d5c41aa960451ff9d58f, type: 3}
+  - {fileID: 3417114003247287460, guid: 396961098b3d3904dbebe9995baa210b, type: 3}
+  - {fileID: 5608908145742263239, guid: cb2b2405140e0e5488b6b42fde1c4342, type: 3}
   spawnDelay: 2
   spawnTime: 3
   gameOverCanvas: {fileID: 128995605}

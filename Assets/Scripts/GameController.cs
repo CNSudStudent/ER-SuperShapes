@@ -37,5 +37,6 @@ public class GameController : MonoBehaviour
         CancelInvoke("Spawn");
         //Set the gameOverCanvas to be visible
         gameOverCanvas.SetActive(true);
+        Time.timeScale = 0;
     }
 }
